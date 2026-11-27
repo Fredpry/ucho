@@ -31,3 +31,8 @@ dist/
 # Local working material
 .ref/
 .venv-test/
+
+# Standard repo (27.11.2026): sekrety, środowiska, cache
+.env
+.env.*
+!.env.example
